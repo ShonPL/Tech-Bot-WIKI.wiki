@@ -1,2 +1,0 @@
-(...) - wymagane informacje
-{...} - opcjonalne informacje
