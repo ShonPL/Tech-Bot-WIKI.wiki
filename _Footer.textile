@@ -1,2 +1,2 @@
-() - wymagane informacje
-{} - opcjonalne informacje
+(...) - wymagane informacje
+{...} - opcjonalne informacje
